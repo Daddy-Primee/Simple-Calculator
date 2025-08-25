@@ -1,0 +1,78 @@
+// https://lucid.app/lucidchart/80451617-d2ff-4bc3-97a6-bd6adabe3856/edit?viewport_loc=-6548%2C660%2C6452%2C4844%2C0_0&invitationId=inv_675a2ddb-ec2b-47bf-b2a9-e9ca6b809021
+
+
+// JavaScript built-in objects are the predefined objects that come with the language. 
+// They are part of the JavaScript core and are available for use in
+//  any program without the need to create them from scratch. 
+//  These objects provide useful properties (characteristics)
+//   and methods (functions) that make programming easier and faster.
+// They serve as tools that help developers work with data such as 
+// numbers, text, dates, arrays, and even errors.
+//  Instead of writing everything manually,
+//   JavaScript provides these ready-made objects to handle common tasks.
+
+// Here are some of the most commonly used built-in objects in JavaScript:
+
+// Object
+// This is the base object from which all other objects are created. 
+// It provides methods for working with key–value pairs and 
+// is considered the foundation of JavaScript objects.
+
+// Number and Math
+// The Number object is used for representing and working with numeric values.
+// The Math object provides mathematical constants and functions, such as rounding numbers, 
+// generating random numbers, and calculating square roots.
+
+// String
+// The String object is used for working with text. 
+// It provides properties like the length of a string and methods for changing case, 
+// extracting parts of text, searching for words, and replacing characters.
+
+// Array
+// The Array object allows storage and manipulation of ordered lists of data. 
+// It has methods to add, remove, and search for items, 
+// as well as advanced operations like mapping, filtering, and reducing values.
+
+// Date
+// The Date object helps in working with dates and times. 
+// It can be used to get the current date, year, month, or time,
+//  and also to format or manipulate dates.
+
+// RegExp (Regular Expression)
+// The RegExp object is used for pattern matching in strings.
+//  It allows developers to search for specific patterns of characters,
+//   such as checking if a string contains numbers.
+
+// Error
+// The Error object and its types (such as TypeError, ReferenceError, and SyntaxError) 
+// represent mistakes or problems that occur during program execution. 
+// They are useful for debugging and error handling.
+
+// TRUTHY AND FALSY VALUES IN JAVASCRIPT
+// In JavaScript, every value is treated as either truthy or falsy when it is evaluated in a Boolean context. 
+// This means that when values are used inside conditions (such as if statements, loops, 
+// or logical expressions), JavaScript automatically converts them to either true or false.
+
+// Truthy Values
+// Truthy values are those that JavaScript considers to be true when tested in a condition.
+// Most values in JavaScript are truthy. Examples of truthy values include:
+// Any non-empty string, such as "hello" or "0".
+// Any non-zero number, such as 5, -3.14, or 1000.
+// Boolean true.
+// Objects and arrays, even if they are empty ({} or []).
+// Special values such as Infinity and -Infinity.
+// When used in a condition, these values are treated as true, so the code inside the condition will run.
+
+// Falsy Values
+// Falsy Values
+// Falsy values are those that JavaScript considers to be false when tested in a condition.
+// There are only a few falsy values in JavaScript, and they are:
+// false – the Boolean false.
+// 0 – the number zero.
+// -0 – negative zero.
+// "" – an empty string.
+// null – the intentional absence of any value.
+// undefined – a variable that has not been assigned a value.
+// NaN – which stands for “Not a Number”.
+// If any of these values are used in a condition, JavaScript treats them as false, 
+// so the code inside the condition will not run.
